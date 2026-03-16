@@ -37,13 +37,8 @@ function App() {
     const complt = taskList.map((task) =>
       task.id === id ? { ...task, isComplete: true } : task,
     );
-    // document.getElementById("ul"){
-
-    // }
     setTaskList(complt);
     console.log(complt);
-    // TODO
-    // Hints: nou itilize fonksyon filter nou ka itilize fonksyon findIndex, Nou ka itilize fonksyon find
   }
 
   return (
