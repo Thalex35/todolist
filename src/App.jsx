@@ -50,7 +50,7 @@ function App() {
     <>
       <nav>
         <p className="logo">DOIT</p>
-        <h1>To do list personiser</h1>
+        <h1>Your To do list</h1>
       </nav>
       <div className="page">
         <form>
@@ -78,7 +78,7 @@ function App() {
             <ul className="list">
               {taskList.map((task, index) => (
                 <li key={index}>
-                  <p>{task.title}</p>
+                  <p className="task">{task.title}</p>
                   <p>{task.desc}</p>
                   <div className="btns">
                     <div>

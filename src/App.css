@@ -25,6 +25,7 @@ form {
 .card {
   width: 400px;
   border: 1px solid gray;
+  border-radius: 10px;
   padding: 40px;
   background-color: rgb(239, 217, 172);
 }
@@ -58,12 +59,16 @@ body {
 }
 
 .btn {
-  padding: 10px 40px;
+  padding: 10px 20px;
   font-size: 1.1em;
   border-radius: 10px;
 }
 
 .mot {
   color: rgb(6, 75, 15);
+  font-weight: bold;
+}
+
+.task {
   font-weight: bold;
 }
