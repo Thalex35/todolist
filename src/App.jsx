@@ -5,7 +5,7 @@ import { Trash } from "lucide-react";
 import { CheckCircle } from "lucide-react";
 
 function App() {
-  const iconSize =16
+  const iconSize = 16;
   const [formData, setFormData] = useState({
     title: "",
     desc: "",
