@@ -1,0 +1,9 @@
+form {
+  display: flex;
+  gap: 30px;
+}
+
+input {
+  padding: 20px;
+  border: 1px solid gray;
+}

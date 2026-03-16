@@ -3,6 +3,7 @@ import { v4 as uuidv4 } from "uuid";
 import { Plus } from "lucide-react";
 import { Trash } from "lucide-react";
 import { CheckCircle } from "lucide-react";
+import "./App.css";
 
 function App() {
   const iconSize = 16;
@@ -33,6 +34,7 @@ function App() {
   }
 
   function complete(id) {
+    const completed = taskList;
     // TODO
     // Hints: nou itilize fonksyon filter nou ka itilize fonksyon findIndex, Nou ka itilize fonksyon find
   }
