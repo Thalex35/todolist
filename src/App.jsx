@@ -34,7 +34,6 @@ function App() {
   }
 
   function complete(id) {
-    const completed = taskList;
     // TODO
     // Hints: nou itilize fonksyon filter nou ka itilize fonksyon findIndex, Nou ka itilize fonksyon find
   }
